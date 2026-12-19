@@ -1,4 +1,4 @@
-<uses-permission android:name="android.permission.INTERNET"/>uses-permission android:name="android.permission.INTERNET"/>manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<uses-permission android:name="android.permission.INTERNET"/>uses-permission android:name="android.permission.INTERNET"/>uses-permission android:name="android.permission.INTERNET"/>manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application android:theme="@android:style/Theme.Material.NoActionBar"
         android:label="ربات هوشمند تریدر" android:usesCleartextTraffic="false">
         <activity android:name=".MainActivity" android:exported="true">
